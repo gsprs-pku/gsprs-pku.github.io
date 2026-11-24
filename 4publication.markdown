@@ -98,8 +98,8 @@ permalink: /publication/
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Bürgmann, R. <br>
-            <em> Geomorphology</em> (Accepted), 2026 <br> 
-            <a href="" >&#91;doi&#93;</a>
+            <em> Geomorphology</em>, 518, 110647, 2026 <br> 
+            <a href="https://doi.org/10.1016/j.geomorph.2026.110647" >&#91;doi&#93;</a>
             <a href="/articles/Hu_2026_Geomorphology.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
