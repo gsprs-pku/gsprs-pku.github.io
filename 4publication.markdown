@@ -1,4 +1,4 @@
----
+<img width="468" height="12" alt="image" src="https://github.com/user-attachments/assets/c31e789b-c3b2-4c7f-beca-5d385ff857af" /><img width="468" height="12" alt="image" src="https://github.com/user-attachments/assets/b97554b3-6d74-4957-854f-af3f99dd2213" /><img width="468" height="12" alt="image" src="https://github.com/user-attachments/assets/754b0aed-30c1-4f6b-b74a-3eefa4726005" />---
 layout: page
 title: Publication
 permalink: /publication/
@@ -117,8 +117,8 @@ permalink: /publication/
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Song, Y.†, Mirzadeh, S.M.J.†, Wu, Q., Li, D., Lin, Y.†, Zhou, Y.†, Chen, M.†, Qi, S., Tiampo, K. <br>
-            <em> The Cryosphere</em> (Accepted), 2026 <br> 
-            <a href="https://doi.org/" >&#91;doi&#93;</a>
+            <em> The Cryosphere</em>, 20(12), 7299–7314, 2026 <br> 
+            <a href="https://doi.org/10.5194/tc-20-7299-2026" >&#91;doi&#93;</a>
             <a href="/articles/Hu_2026_TC.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
@@ -154,8 +154,8 @@ permalink: /publication/
               </span>
             </strong>
             <br> Xiao, J.†, <b>Hu, X.*</b>, Lin, Y.†, Qi, S. <br>
-            <em> Catena </em> (Accepted), 2026 <br> 
-            <a href="https://doi.org/" >&#91;doi&#93;</a>
+            <em> Catena </em>, 110845, 2026 <br> 
+            <a href="https://doi.org/10.1016/j.catena.2026.110845" >&#91;doi&#93;</a>
             <a href="/articles/Xiao_2026_Catena.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
