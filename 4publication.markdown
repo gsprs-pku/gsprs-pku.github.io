@@ -40,19 +40,19 @@ permalink: /publication/
         <tr>
         <td style="width: 30%;">
         <!--change the picture here!!-->
-          <img src="{{site.url}}/imgs/article_img/Lin_2027_JGRMLC.png" />
+          <img src="{{site.url}}/imgs/article_img/Hu_2027_GRL.png" />
         </td>
         <td style="width: 70%;">
           <p>
             <strong>
               <span class="links">
-                70. Automated multimodal mapping of lunar impact craters with neural architecture search
+                71. Creeping faults and mobile landslides shoulder to shoulder in the San Francisco East Bay Hills
               </span>
             </strong>
-            <br> Lin, F.†, <b>Hu, X.*</b>, Zhou, Y.†, Lin, Y.†<br>
-            <em> Journal of Geophysical Research: Machine Learning and Computation</em> (Accepted), 2027 <br> 
+            <br> <b>Hu, X.*</b>, Roland Bürgmann, Eric J. Fielding, Alessandro Ferretti<br>
+            <em> Geophysical Research Letters</em> (Accepted), 2027 <br> 
             <a href="https://doi.org/" >&#91;doi&#93;</a>
-            <a href="/articles/Lin_2027_JGRMLC.pdf" download>&#91;pdf&#93;</a>
+            <a href="/articles/Hu_2027_GRL.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
         </tr>
@@ -65,7 +65,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                69. Globe-CraterSAM: a training-free generalizable framework for mapping sub-kilometer Martian craters
+                70. Globe-CraterSAM: a training-free generalizable framework for mapping sub-kilometer Martian craters
               </span>
             </strong>
             <br> Lin, Y.†, <b>Hu, X.*</b><br>
@@ -84,7 +84,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                68. Flattening hilly and gully Loess Plateau: from the ongoing subsidence and land cover changes to future landslide susceptibility
+                69. Flattening hilly and gully Loess Plateau: from the ongoing subsidence and land cover changes to future landslide susceptibility
               </span>
             </strong>
             <br> Xiao, J.†, <b>Hu, X.*</b>, Lin, Y.†, Qi, S. <br>
@@ -113,7 +113,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                67. A global view of urban land subsidence and its changing trajectories
+                68. A global view of urban land subsidence and its changing trajectories
               </span>
             </strong>
             <br> Wang, L., Ao, Z., Tao, S.*, <b>Hu, X.*</b>, Hu, X.M., Ran Y.†, Wang, G., Zhao, K., Bai, H., Xiao, J., Xue, B., Zhao, X., Zhang, F., Jiang, K., Lin, Y., Huang, Y., Gao, Y., Jiang, T., Peng, Z., Zhu, J., Zhao, S., Wang, S., Zhu, B., Wang, Z., Liu, H., Tang, Z., Xing, H., Liu, Y., Fang, J. <br>
@@ -132,7 +132,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                66. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
+                67. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Bürgmann, R. <br>
@@ -151,7 +151,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                65. Linking InSAR-derived deformation to active layer freeze-thaw and permafrost dynamics in the Qinghai-Tibet Engineering Corridor
+                66. Linking InSAR-derived deformation to active layer freeze-thaw and permafrost dynamics in the Qinghai-Tibet Engineering Corridor
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Song, Y.†, Mirzadeh, S.M.J.†, Wu, Q., Li, D., Lin, Y.†, Zhou, Y.†, Chen, M.†, Qi, S., Tiampo, K. <br>
@@ -170,13 +170,32 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                64. 3D displacement mapping from hillshade offsets: multi-decadal deceleration and secondary mini-sliding at the Slumgullion landslide, Colorado, USA
+                65. 3D displacement mapping from hillshade offsets: multi-decadal deceleration and secondary mini-sliding at the Slumgullion landslide, Colorado, USA
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Tiampo, K. F., Bürgmann, R., Schulz, W., Lu, Z., Cassotto, R., Materna, K., Hu, L., Zhao, Z. <br>
             <em> Journal of Geophysical Research: Solid Earth</em>, 131, e2026JB034517, 2026 <br> 
             <a href="https://doi.org/10.1029/2026JB034517" >&#91;doi&#93;</a>
             <a href="/articles/Hu_2026_JGRSE.pdf" download>&#91;pdf&#93;</a>
+            </p>
+        </td>
+        </tr>
+        <tr>
+        <td style="width: 30%;">
+        <!--change the picture here!!-->
+          <img src="{{site.url}}/imgs/article_img/Lin_2026_JGRMLC.png" />
+        </td>
+        <td style="width: 70%;">
+          <p>
+            <strong>
+              <span class="links">
+                64. Automated multimodal mapping of lunar impact craters with neural architecture search
+              </span>
+            </strong>
+            <br> Lin, F.†, <b>Hu, X.*</b>, Zhou, Y.†, Lin, Y.†<br>
+            <em> Journal of Geophysical Research: Machine Learning and Computation</em>, 3, e2026JH001483, 2026 <br> 
+            <a href="https://doi.org/10.1029/2026JH001483" >&#91;doi&#93;</a>
+            <a href="/articles/Lin_2026_JGRMLC.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
         </tr>
