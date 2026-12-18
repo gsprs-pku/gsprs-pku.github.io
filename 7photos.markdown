@@ -13,7 +13,7 @@ permalink: /photos/
 
 <body>
     <div align=center>
-    <img src="{{site.url}}/imgs/group_photos/2026fall_loop.gif" width="800" >
+    <img src="{{site.url}}/imgs/group_photos/202612_dinner.jpg" width="800" >
     </div>
     <td> Dec 2026 - largest number ever! Yuanzhuo, Yiling, Yongxuan, Xiangqi, Yige, Xie, Jinghui, Yuqi, Feng, Zijin, Mei. </td> 
     <br>
