@@ -78,7 +78,7 @@ permalink: /publication/
         <tr>
         <td style="width: 30%;">
         <!--change the picture here!!-->
-          <img src="{{site.url}}/imgs/article_img/Xiao_2026_Catena.png" />
+          <img src="{{site.url}}/imgs/article_img/Xiao_2027_Catena.png" />
         </td>
         <td style="width: 70%;">
           <p>
@@ -88,9 +88,9 @@ permalink: /publication/
               </span>
             </strong>
             <br> Xiao, J.†, <b>Hu, X.*</b>, Lin, Y.†, Qi, S. <br>
-            <em> Catena</em>, 277, 110845, 2026 <br> 
+            <em> Catena</em>, 277, 110845, 2027 <br> 
             <a href="https://doi.org/10.1016/j.catena.2026.110845" >&#91;doi&#93;</a>
-            <a href="/articles/Xiao_2026_Catena.pdf" download>&#91;pdf&#93;</a>
+            <a href="/articles/Xiao_2027_Catena.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
         </tr>
