@@ -59,6 +59,25 @@ permalink: /publication/
         <tr>
         <td style="width: 30%;">
         <!--change the picture here!!-->
+          <img src="{{site.url}}/imgs/article_img/Hu_2027_Geomorphology.png" />
+        </td>
+        <td style="width: 70%;">
+          <p>
+            <strong>
+              <span class="links">
+                67. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
+              </span>
+            </strong>
+            <br> <b>Hu, X.*</b>, Bürgmann, R. <br>
+            <em> Geomorphology</em>, 518, 110647, 2027 <br> 
+            <a href="https://doi.org/10.1016/j.geomorph.2026.110647" >&#91;doi&#93;</a>
+            <a href="/articles/Hu_2027_Geomorphology.pdf" download>&#91;pdf&#93;</a>
+            </p>
+        </td>
+        </tr>
+        <tr>
+        <td style="width: 30%;">
+        <!--change the picture here!!-->
           <img src="{{site.url}}/imgs/article_img/Lin_2027_ISPRS.png" />
         </td>
         <td style="width: 70%;">
@@ -120,25 +139,6 @@ permalink: /publication/
             <em> Nature Cities</em>, 2026 <br> 
             <a href="https://doi.org/10.1038/s44284-026-00527-8" >&#91;doi&#93;</a>
             <a href="/articles/Wang_2026_NCities.pdf" download>&#91;pdf&#93;</a>
-            </p>
-        </td>
-        </tr>
-        <tr>
-        <td style="width: 30%;">
-        <!--change the picture here!!-->
-          <img src="{{site.url}}/imgs/article_img/Hu_2026_Geomorphology.png" />
-        </td>
-        <td style="width: 70%;">
-          <p>
-            <strong>
-              <span class="links">
-                67. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
-              </span>
-            </strong>
-            <br> <b>Hu, X.*</b>, Bürgmann, R. <br>
-            <em> Geomorphology</em>, 518, 110647, 2026 <br> 
-            <a href="https://doi.org/10.1016/j.geomorph.2026.110647" >&#91;doi&#93;</a>
-            <a href="/articles/Hu_2026_Geomorphology.pdf" download>&#91;pdf&#93;</a>
             </p>
         </td>
         </tr>
