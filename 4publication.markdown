@@ -65,7 +65,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                67. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
+                70. InSAR reveals present-day motion of the Corfu Landslide Complex, Washington – a previously proposed Martian landslide analogue
               </span>
             </strong>
             <br> <b>Hu, X.*</b>, Bürgmann, R. <br>
@@ -84,7 +84,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                70. Globe-CraterSAM: a training-free generalizable framework for mapping sub-kilometer Martian craters
+                69. Globe-CraterSAM: a training-free generalizable framework for mapping sub-kilometer Martian craters
               </span>
             </strong>
             <br> Lin, Y.†, <b>Hu, X.*</b><br>
@@ -103,7 +103,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                69. Flattening hilly and gully Loess Plateau: from the ongoing subsidence and land cover changes to future landslide susceptibility
+                68. Flattening hilly and gully Loess Plateau: from the ongoing subsidence and land cover changes to future landslide susceptibility
               </span>
             </strong>
             <br> Xiao, J.†, <b>Hu, X.*</b>, Lin, Y.†, Qi, S. <br>
@@ -132,7 +132,7 @@ permalink: /publication/
           <p>
             <strong>
               <span class="links">
-                68. A global view of urban land subsidence and its changing trajectories
+                67. A global view of urban land subsidence and its changing trajectories
               </span>
             </strong>
             <br> Wang, L., Ao, Z., Tao, S.*, <b>Hu, X.*</b>, Hu, X.M., Ran Y.†, Wang, G., Zhao, K., Bai, H., Xiao, J., Xue, B., Zhao, X., Zhang, F., Jiang, K., Lin, Y., Huang, Y., Gao, Y., Jiang, T., Peng, Z., Zhu, J., Zhao, S., Wang, S., Zhu, B., Wang, Z., Liu, H., Tang, Z., Xing, H., Liu, Y., Fang, J. <br>
@@ -212,7 +212,7 @@ permalink: /publication/
               </span>
             </strong>
             <br> Ran, Y.†, <b>Hu, X.*</b>, Wang, F., Tao, S., Yu, X., Liu-Zeng, J., Ao, Z., Liang, X., Wang, G. <br>
-            <em> Communications Earth & Environment</em>, 2026 <br> 
+            <em> Communications Earth & Environment</em>, 7, 1067, 2026 <br> 
             <a href="https://doi.org/10.1038/s43247-026-04068-9" >&#91;doi&#93;</a>
             <a href="/articles/Ran_2026_CEE.pdf" download>&#91;pdf&#93;</a>
             </p>
